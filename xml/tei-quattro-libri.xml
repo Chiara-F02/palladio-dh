@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng"
+            type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<!--
+  Codifica TEI P5 di un estratto dell'item 001.
+  Fenomeni testuali modellati: antroponimi (persName), toponimi (placeName con @ref a GeoNames),
+  lessico tecnico architettonico (term con @ref a Getty AAT), misure e rapporti proporzionali
+  (measure, num), confini di pagina dell'edizione 1570 (pb), rinvii alle tavole (ref/figure).
+-->
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="it">
+
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">I Quattro Libri dell'Architettura, Libro Secondo, cap. XIV: Delle case di villa</title>
+        <title type="sub">Edizione digitale codificata in TEI P5 — estratto</title>
+        <author ref="https://viaf.org/viaf/17227673/">Palladio, Andrea</author>
+        <respStmt>
+          <resp>trascrizione, codifica TEI e riconciliazione delle entità</resp>
+          <name>Curatela del progetto Palladio Digitale</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Palladio Digitale — progetto finale di Digital Humanities</publisher>
+        <date when="2026">2026</date>
+        <idno type="URN">urn:palladio-digitale:item:001:tei</idno>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</licence>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <author>Andrea Palladio</author>,
+          <title level="m">I Quattro Libri dell'Architettura</title>,
+          <pubPlace ref="https://sws.geonames.org/3164603/">Venezia</pubPlace>,
+          <publisher>Domenico de' Franceschi</publisher>,
+          <date when="1570">1570</date>,
+          <biblScope unit="book">II</biblScope>,
+          <biblScope unit="chapter">XIV</biblScope>.
+          <ref target="https://archive.org/details/iquattrolibridel00pall">Esemplare digitalizzato</ref>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+
+    <encodingDesc>
+      <projectDesc>
+        <p>La codifica documenta i fenomeni utili al confronto fra la norma teorica del trattato e i dati
+           rilevati sugli edifici costruiti: in particolare misure, rapporti proporzionali e riferimenti
+           topografici.</p>
+      </projectDesc>
+      <editorialDecl>
+        <normalization>
+          <p>Trascrizione diplomatico-interpretativa: conservate le grafie originali (percioche, fabrica);
+             sciolte le abbreviazioni tironiane; normalizzata la punteggiatura d'uso moderno solo dove
+             necessaria alla comprensione.</p>
+        </normalization>
+        <hyphenation eol="hard">
+          <p>Le divisioni di parola a fine riga dell'originale non sono conservate.</p>
+        </hyphenation>
+      </editorialDecl>
+      <classDecl>
+        <taxonomy xml:id="aat">
+          <bibl>Getty Art &amp; Architecture Thesaurus</bibl>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
+
+    <profileDesc>
+      <langUsage>
+        <language ident="it">Italiano volgare cinquecentesco</language>
+      </langUsage>
+      <textClass>
+        <keywords scheme="#aat">
+          <term ref="http://vocab.getty.edu/aat/300005519">ville</term>
+          <term ref="http://vocab.getty.edu/aat/300264578">trattati di architettura</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+
+    <revisionDesc>
+      <change when="2026-01-15" who="#curatela">Prima codifica dell'estratto e riconciliazione delle entità.</change>
+    </revisionDesc>
+  </teiHeader>
+
+  <text>
+    <body>
+      <div type="chapter" n="XIV" xml:id="lib2-cap14">
+        <head>Cap. XIV. Delle case di villa.</head>
+
+        <pb n="45" facs="https://archive.org/details/iquattrolibridel00pall"/>
+
+        <p>Ma prima che si venga alle piante, mi è paruto conveniente dire quelle cose che à tutte le
+           <term ref="http://vocab.getty.edu/aat/300005519">case di villa</term> si aspettano: percioche
+           non solo alla comodità, ma alla sanità ancora si deve haver riguardo.</p>
+
+        <p>Si deve eleggere il sito il più commodo che si può, nel mezo della possessione, affinché il
+           padrone, senza molta fatica possa d'ogni intorno vedere, e migliorare le sue parti. Ove si
+           fabricherà sopra il fiume, si haverà cura che l'acqua non venga contra i muri, come si vede
+           nelle fabriche vicine à <placeName ref="https://sws.geonames.org/6541465/">Vicenza</placeName>
+           e à <placeName ref="https://sws.geonames.org/3164603/">Venetia</placeName>.</p>
+
+        <p>Le stanze grandi con le mediocri, e queste con le picciole in modo siano compartite, che, come
+           ho detto altrove, una parte della fabrica corrisponda all'altra: onde tutto il corpo
+           dell'edificio habbia in se una certa convenienza di membri.</p>
+
+        <p>Le più belle e proportionate maniere di stanze sono <num value="7">sette</num>: percioche ò si
+           faranno tonde, ò quadrate, ò la lunghezza loro sarà per la
+           <measure type="ratio" quantity="1.414" unit="proportion">diagonale del quadrato</measure>,
+           overo di <measure type="ratio" quantity="1.333" unit="proportion">un quadro e un terzo</measure>,
+           ò di <measure type="ratio" quantity="1.5" unit="proportion">un quadro e mezo</measure>,
+           ò di <measure type="ratio" quantity="1.666" unit="proportion">un quadro e due terzi</measure>,
+           ò di <measure type="ratio" quantity="2" unit="proportion">due quadri</measure>.</p>
+
+        <p>Le <term ref="http://vocab.getty.edu/aat/300002590">loggie</term> per lo più si fanno nella
+           parte dinanzi e di dietro della casa: e le loro <measure type="width" quantity="16"
+           unit="piede-vicentino">larghezze</measure> non siano minori della altezza delle colonne
+           misurata sotto il capitello.</p>
+
+        <p>Le coperte per le cose di villa, cioè le <term ref="http://www.wikidata.org/entity/Q3636228">barchesse</term>,
+           si faranno dall'uno e dall'altro lato della casa del padrone, si che ne l'una ne l'altra
+           impedisca la vista, e siano di ornamento alla fabrica; come si vede nella fabrica del
+           <persName ref="https://viaf.org/viaf/56616960/">Reverendissimo Monsignor Daniele Barbaro</persName>,
+           eletto Patriarca d'Aquileia, à <placeName ref="https://sws.geonames.org/3173007/">Maser</placeName>.</p>
+
+        <p><ref target="#tav-13">Le piante e gli alzati che seguono</ref> mostrano in disegno quanto si è
+           detto: e per la maggior parte sono di fabriche già edificate, e alcune ancora da porre in opera.</p>
+
+        <figure xml:id="tav-13">
+          <head>Tavola XIII — Villa Almerico a Vicenza</head>
+          <figDesc>Pianta centrale con quattro logge esastile identiche, sala circolare coperta da cupola
+             emisferica e scalinate simmetriche sui quattro fronti.</figDesc>
+          <graphic url="https://commons.wikimedia.org/wiki/Special:FilePath/Villa%20Rotonda%20plan.jpg"/>
+        </figure>
+
+        <pb n="46"/>
+
+        <p>Questa è a Vicenza, sopra un monticello di ascesa facilissima, che è la
+           <name type="building" ref="http://www.wikidata.org/entity/Q505574">Villa Almerico</name>, la
+           quale è cinta da altri amenissimi colli, che rendono l'aspetto di un molto grande theatro.</p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dati strutturati e riconciliazione — Palladio Digitale</title>
+    <meta name="description" content="Tabella dei dati strutturati della collezione Palladio Digitale: entità riconciliate su VIAF, Wikidata, GeoNames, Getty AAT/TGN, con coordinate e date normalizzate.">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark navbar-ink sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-bank2 me-2 text-primary"></i>Palladio<span class="text-primary">Digitale</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Apri il menu di navigazione">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="progetto.html">Il progetto</a></li>
+                    <li class="nav-item"><a class="nav-link" href="catalogo.html">Catalogo</a></li>
+                    <li class="nav-item"><a class="nav-link" href="item-quattro-libri.html">Item</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="dati.html">Dati</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-header py-5">
+        <div class="container">
+            <h1 class="display-6 fw-bold">Dati strutturati e riconciliazione</h1>
+            <p class="lead mb-0">Le entità estratte dagli item della collezione, normalizzate e allineate a vocabolari
+               e archivi di autorità internazionali per garantire interoperabilità e riuso.</p>
+        </div>
+    </header>
+
+    <main class="container py-5">
+
+        <section class="mb-5">
+            <h2 class="h4 section-title">Metodo di riconciliazione</h2>
+            <div class="row g-3">
+                <div class="col-md-3">
+                    <div class="bg-white border p-3 h-100">
+                        <p class="xsmall text-uppercase text-muted mb-1">Persone</p>
+                        <p class="small mb-0"><strong>VIAF</strong> + Wikidata + LCNAF per architetti, committenti e tipografi.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bg-white border p-3 h-100">
+                        <p class="xsmall text-uppercase text-muted mb-1">Luoghi</p>
+                        <p class="small mb-0"><strong>GeoNames</strong> + Getty TGN, con coordinate decimali WGS 84.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bg-white border p-3 h-100">
+                        <p class="xsmall text-uppercase text-muted mb-1">Concetti</p>
+                        <p class="small mb-0"><strong>Getty AAT</strong> + LCSH per il lessico architettonico.</p>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="bg-white border p-3 h-100">
+                        <p class="xsmall text-uppercase text-muted mb-1">Date</p>
+                        <p class="small mb-0">Normalizzazione <strong>ISO 8601 / EDTF</strong> per gli intervalli incerti.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TABELLA DATI: PERSONE -->
+        <section class="mb-5">
+            <div class="d-flex flex-wrap justify-content-between align-items-end mb-2">
+                <h2 class="h4 section-title mb-0">Persone</h2>
+                <span class="xsmall text-muted">4 entità · tutte riconciliate</span>
+            </div>
+            <div class="table-responsive bg-white border">
+                <table class="table table-hover table-striped align-middle small mb-0">
+                    <caption class="p-3 xsmall">Tabella 1 — Persone citate negli item, con identificativi di autorità e date normalizzate.</caption>
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Nome normalizzato</th>
+                            <th scope="col">Ruolo</th>
+                            <th scope="col">Date (ISO 8601)</th>
+                            <th scope="col">VIAF</th>
+                            <th scope="col">Wikidata</th>
+                            <th scope="col">Item collegati</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Palladio, Andrea</th>
+                            <td>Architetto, autore</td>
+                            <td>1508-11-30 / 1580-08-19</td>
+                            <td><a href="https://viaf.org/viaf/17227673/" target="_blank" rel="noopener" class="uri-mono">17227673</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q177692" target="_blank" rel="noopener" class="uri-mono">Q177692</a></td>
+                            <td><a href="item-quattro-libri.html">001</a>, <a href="item-rotonda.html">002</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Scamozzi, Vincenzo</th>
+                            <td>Architetto (completamento)</td>
+                            <td>1548 / 1616</td>
+                            <td><a href="https://viaf.org/viaf/27080418/" target="_blank" rel="noopener" class="uri-mono">27080418</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q317457" target="_blank" rel="noopener" class="uri-mono">Q317457</a></td>
+                            <td><a href="item-rotonda.html">002</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Barbaro, Daniele</th>
+                            <td>Committente, umanista</td>
+                            <td>1514 / 1570</td>
+                            <td><a href="https://viaf.org/viaf/56616960/" target="_blank" rel="noopener" class="uri-mono">56616960</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q1163124" target="_blank" rel="noopener" class="uri-mono">Q1163124</a></td>
+                            <td><a href="catalogo.html">005</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Goethe, Johann Wolfgang von</th>
+                            <td>Autore della fonte di ricezione</td>
+                            <td>1749-08-28 / 1832-03-22</td>
+                            <td><a href="https://viaf.org/viaf/24602065/" target="_blank" rel="noopener" class="uri-mono">24602065</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q5879" target="_blank" rel="noopener" class="uri-mono">Q5879</a></td>
+                            <td><a href="catalogo.html">009</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- TABELLA DATI: LUOGHI -->
+        <section class="mb-5">
+            <div class="d-flex flex-wrap justify-content-between align-items-end mb-2">
+                <h2 class="h4 section-title mb-0">Luoghi e edifici</h2>
+                <span class="xsmall text-muted">coordinate WGS 84 in gradi decimali</span>
+            </div>
+            <div class="table-responsive bg-white border">
+                <table class="table table-hover table-striped align-middle small mb-0">
+                    <caption class="p-3 xsmall">Tabella 2 — Luoghi ed edifici della collezione; le coordinate alimentano la mappa Leaflet in home page.</caption>
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Denominazione</th>
+                            <th scope="col">Comune</th>
+                            <th scope="col">Latitudine</th>
+                            <th scope="col">Longitudine</th>
+                            <th scope="col">GeoNames</th>
+                            <th scope="col">Wikidata</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Villa Almerico Capra «La Rotonda»</th>
+                            <td>Vicenza</td><td class="uri-mono">45.53152</td><td class="uri-mono">11.56027</td>
+                            <td><a href="https://www.geonames.org/6541465/" target="_blank" rel="noopener" class="uri-mono">6541465</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q505574" target="_blank" rel="noopener" class="uri-mono">Q505574</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Villa Foscari «La Malcontenta»</th>
+                            <td>Mira (VE)</td><td class="uri-mono">45.43667</td><td class="uri-mono">12.20167</td>
+                            <td><a href="https://www.geonames.org/3173736/" target="_blank" rel="noopener" class="uri-mono">3173736</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q1139609" target="_blank" rel="noopener" class="uri-mono">Q1139609</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Villa Emo</th>
+                            <td>Vedelago (TV)</td><td class="uri-mono">45.68361</td><td class="uri-mono">11.98111</td>
+                            <td><a href="https://www.geonames.org/3164122/" target="_blank" rel="noopener" class="uri-mono">3164122</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q1139605" target="_blank" rel="noopener" class="uri-mono">Q1139605</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Villa Barbaro</th>
+                            <td>Maser (TV)</td><td class="uri-mono">45.81028</td><td class="uri-mono">11.97500</td>
+                            <td><a href="https://www.geonames.org/3173007/" target="_blank" rel="noopener" class="uri-mono">3173007</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q1139601" target="_blank" rel="noopener" class="uri-mono">Q1139601</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Venezia (luogo di stampa)</th>
+                            <td>Venezia</td><td class="uri-mono">45.43713</td><td class="uri-mono">12.33265</td>
+                            <td><a href="https://www.geonames.org/3164603/" target="_blank" rel="noopener" class="uri-mono">3164603</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q641" target="_blank" rel="noopener" class="uri-mono">Q641</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- TABELLA DATI: CONCETTI -->
+        <section class="mb-5">
+            <h2 class="h4 section-title">Concetti e lessico architettonico</h2>
+            <div class="table-responsive bg-white border">
+                <table class="table table-hover table-striped align-middle small mb-0">
+                    <caption class="p-3 xsmall">Tabella 3 — Termini tecnici marcati con <code>&lt;term&gt;</code> nella codifica TEI e allineati ai vocabolari Getty e LCSH.</caption>
+                    <thead class="table-dark">
+                        <tr>
+                            <th scope="col">Termine</th>
+                            <th scope="col">Definizione operativa</th>
+                            <th scope="col">Getty AAT</th>
+                            <th scope="col">LCSH / Wikidata</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Villa</th>
+                            <td>Residenza di campagna con funzione produttiva e di rappresentanza.</td>
+                            <td><a href="https://vocab.getty.edu/aat/300005519" target="_blank" rel="noopener" class="uri-mono">300005519</a></td>
+                            <td><a href="https://id.loc.gov/authorities/subjects/sh85143795" target="_blank" rel="noopener" class="uri-mono">sh85143795</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Barchessa</th>
+                            <td>Corpo porticato di servizio destinato ad attività agricole.</td>
+                            <td><a href="https://vocab.getty.edu/aat/300004130" target="_blank" rel="noopener" class="uri-mono">300004130</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q3636228" target="_blank" rel="noopener" class="uri-mono">Q3636228</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Loggia</th>
+                            <td>Spazio coperto aperto su almeno un lato, con colonne o pilastri.</td>
+                            <td><a href="https://vocab.getty.edu/aat/300002590" target="_blank" rel="noopener" class="uri-mono">300002590</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q188715" target="_blank" rel="noopener" class="uri-mono">Q188715</a></td>
+                        </tr>
+                        <tr>
+                            <th scope="row" class="fw-semibold">Ordine architettonico</th>
+                            <td>Sistema normativo di proporzioni fra colonna, trabeazione e basamento.</td>
+                            <td><a href="https://vocab.getty.edu/aat/300020123" target="_blank" rel="noopener" class="uri-mono">300020123</a></td>
+                            <td><a href="https://www.wikidata.org/wiki/Q193604" target="_blank" rel="noopener" class="uri-mono">Q193604</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="h4 section-title">Dataset scaricabili</h2>
+            <p class="small">I dati sono resi disponibili anche in formato aperto, secondo il principio FAIR del riuso.</p>
+            <div class="d-flex flex-wrap gap-2">
+                <a href="xml/dc-quattro-libri.xml" target="_blank" class="btn btn-outline-dark btn-sm"><i class="bi bi-filetype-xml me-1"></i>DC — item 001</a>
+                <a href="xml/dc-rotonda.xml" target="_blank" class="btn btn-outline-dark btn-sm"><i class="bi bi-filetype-xml me-1"></i>DC — item 002</a>
+                <a href="xml/tei-quattro-libri.xml" target="_blank" class="btn btn-outline-dark btn-sm"><i class="bi bi-code-slash me-1"></i>TEI P5 — full text</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-1 small">© 2026 Palladio Digitale — progetto finale di Digital Humanities</p>
+            <p class="mb-0 xsmall">Testi e metadati CC BY-NC 4.0 · immagini da Wikimedia Commons</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

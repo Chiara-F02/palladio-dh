@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Record descrittivo dell'item 001 della collezione "Palladio Digitale".
+  Profilo applicativo: Simple Dublin Core (DCMI Metadata Terms) secondo lo schema OAI-DC,
+  esteso con elementi dcterms per la copertura spaziale, temporale e le relazioni tipizzate.
+-->
+<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+           xmlns:dc="http://purl.org/dc/elements/1.1/"
+           xmlns:dcterms="http://purl.org/dc/terms/"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/
+                               http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+
+  <dc:title xml:lang="it">I Quattro Libri dell'Architettura. Libro Secondo, capitolo XIV: Delle case di villa</dc:title>
+  <dc:creator>Palladio, Andrea, 1508-1580</dc:creator>
+  <dc:contributor>Franceschi, Domenico de' (tipografo)</dc:contributor>
+  <dc:publisher>Domenico de' Franceschi, Venezia</dc:publisher>
+  <dc:date>1570</dc:date>
+
+  <dc:subject xml:lang="it">Architettura del Rinascimento — Italia</dc:subject>
+  <dc:subject xml:lang="it">Ville — Veneto</dc:subject>
+  <dc:subject xml:lang="it">Trattati di architettura</dc:subject>
+  <dc:subject xml:lang="it">Proporzioni architettoniche</dc:subject>
+
+  <dc:description xml:lang="it">Capitolo del Libro Secondo dedicato alle regole di composizione delle case
+    di villa: scelta del sito, rapporti proporzionali fra le stanze, centralità della sala, integrazione
+    fra il corpo padronale e le fabbriche rustiche. Il testo costituisce il riferimento normativo con cui
+    la collezione confronta gli edifici effettivamente costruiti.</dc:description>
+
+  <dc:type>Text</dc:type>
+  <dc:format>application/xml</dc:format>
+  <dc:format>image/jpeg</dc:format>
+  <dc:identifier>urn:palladio-digitale:item:001</dc:identifier>
+  <dc:source>Edizione Venezia 1570, esemplare digitalizzato disponibile su Internet Archive</dc:source>
+  <dc:language>ita</dc:language>
+  <dc:relation>urn:palladio-digitale:item:002</dc:relation>
+  <dc:coverage xml:lang="it">Repubblica di Venezia, Terraferma veneta, secolo XVI</dc:coverage>
+  <dc:rights>Opera in pubblico dominio; metadati e codifica rilasciati con licenza CC BY-NC 4.0</dc:rights>
+
+  <!-- Estensioni dcterms: riconciliazione su archivi di autorità e vocabolari controllati -->
+  <dcterms:creator xsi:type="dcterms:URI">https://viaf.org/viaf/17227673/</dcterms:creator>
+  <dcterms:creator xsi:type="dcterms:URI">http://www.wikidata.org/entity/Q177692</dcterms:creator>
+  <dcterms:subject xsi:type="dcterms:URI">http://vocab.getty.edu/aat/300005519</dcterms:subject>
+  <dcterms:subject xsi:type="dcterms:URI">https://id.loc.gov/authorities/subjects/sh85006769</dcterms:subject>
+  <dcterms:spatial xsi:type="dcterms:URI">https://sws.geonames.org/3164603/</dcterms:spatial>
+  <dcterms:temporal xsi:type="dcterms:W3CDTF">1570</dcterms:temporal>
+  <dcterms:isPartOf>Palladio Digitale: Teoria vs Realtà</dcterms:isPartOf>
+  <dcterms:hasVersion xsi:type="dcterms:URI">https://archive.org/details/iquattrolibridel00pall</dcterms:hasVersion>
+  <dcterms:hasFormat xsi:type="dcterms:URI">tei-quattro-libri.xml</dcterms:hasFormat>
+  <dcterms:isReferencedBy xsi:type="dcterms:URI">http://www.wikidata.org/entity/Q1191646</dcterms:isReferencedBy>
+  <dcterms:license xsi:type="dcterms:URI">https://creativecommons.org/licenses/by-nc/4.0/</dcterms:license>
+  <dcterms:accrualMethod xml:lang="it">Selezione curatoriale</dcterms:accrualMethod>
+  <dcterms:modified xsi:type="dcterms:W3CDTF">2026-01-15</dcterms:modified>
+
+</oai_dc:dc>
